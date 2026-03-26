@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<PrecipitatorConfig>
+  <SensorConnection>
+    <COM>COM2</COM>
+    <MAC>CA:B8:31:00:00:59</MAC>
+    <Accelerometer_Range>16G</Accelerometer_Range>
+    <Sampling_Frequency>800</Sampling_Frequency>
+  </SensorConnection>
+  <Record>
+    <RecodeFolderPath>record</RecodeFolderPath>
+  </Record>
+</PrecipitatorConfig>
+
+
